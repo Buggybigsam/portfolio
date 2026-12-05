@@ -17,6 +17,17 @@ interface ProjectItem {
 
 const PROJECTS: ProjectItem[] = [
   {
+    id: "rose-of-sharon",
+    title: "Rose of Sharon Kids Montessori",
+    desc: "Institutional school website from Crèche to JHS 3 with online admissions and WhatsApp parent support.",
+    image: "/images/rose-of-sharon-montessori.jpg",
+    url: "https://roseofsharonkidsmontesorri.com/",
+    tags: ["Next.js", "Admissions", "Live Site"],
+    fullDesc:
+      "A welcoming, responsive school platform built for Rose of Sharon Kids Montessori, guiding parents through the Montessori curriculum (Crèche to JHS 3), admissions applications, careers, and direct WhatsApp enquiries.",
+    github: "https://github.com/Buggybigsam",
+  },
+  {
     id: "craftconnect",
     title: "CraftConnect",
     desc: "Smart booking platform for verified local artisans in Ghana with Paystack payments.",
@@ -111,7 +122,7 @@ export default function Portfolio() {
                   }
                 }}
               >
-                <div className="relative w-full aspect-[16/10] overflow-hidden bg-[#181818]">
+                <div className="relative w-full aspect-[16/10] overflow-hidden bg-[#f1f5f9]">
                   <Image
                     className="project__thumb object-cover"
                     src={withBasePath(project.image)}
@@ -141,24 +152,24 @@ export default function Portfolio() {
       {/* Optional Interactive Detail Modal */}
       {selectedProject && (
         <div
-          className="fixed inset-0 z-[10000] flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fadeIn"
+          className="fixed inset-0 z-[10000] flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-md animate-fadeIn"
           onClick={() => setSelectedProject(null)}
         >
           <div
-            className="bg-[#111111] rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-[#242424]"
+            className="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-[#e2e8f0]"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between pb-3 border-b border-[#242424]">
-              <h3 className="text-xl font-bold text-[#F5F5F0]">{selectedProject.title}</h3>
+            <div className="flex items-center justify-between pb-3 border-b border-[#e2e8f0]">
+              <h3 className="text-xl font-bold text-[#0f172a]">{selectedProject.title}</h3>
               <button
                 onClick={() => setSelectedProject(null)}
-                className="text-[#9A9A9A] hover:text-[#F5F5F0] p-1 text-2xl leading-none"
+                className="text-[#64748b] hover:text-[#0f172a] p-1 text-2xl leading-none"
               >
                 &times;
               </button>
             </div>
             <div className="py-4">
-              <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden mb-4 bg-[#181818] border border-[#242424]">
+              <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden mb-4 bg-[#f1f5f9] border border-[#e2e8f0]">
                 <Image
                   src={withBasePath(selectedProject.image)}
                   alt={selectedProject.title}
@@ -166,7 +177,7 @@ export default function Portfolio() {
                   className="object-cover"
                 />
               </div>
-              <p className="text-[#9A9A9A] text-sm leading-relaxed mb-4">
+              <p className="text-[#475569] text-sm leading-relaxed mb-4">
                 {selectedProject.fullDesc || selectedProject.desc}
               </p>
               <div className="flex flex-wrap gap-2 mb-6">
@@ -180,7 +191,7 @@ export default function Portfolio() {
                 ))}
               </div>
             </div>
-            <div className="flex gap-3 justify-end pt-2 border-t border-[#242424]">
+            <div className="flex gap-3 justify-end pt-2 border-t border-[#e2e8f0]">
               {selectedProject.github && (
                 <a
                   href={selectedProject.github}

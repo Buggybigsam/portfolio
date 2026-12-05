@@ -3,16 +3,16 @@
 import { useEffect, useRef, useState } from "react";
 
 const SKILLS = [
-  { name: "Python", value: 95 },
-  { name: "JavaScript", value: 90 },
-  { name: "C++", value: 82 },
-  { name: "C#", value: 80 },
-  { name: "Java", value: 84 },
-  { name: "UX Design", value: 88 },
-  { name: "HTML", value: 93 },
-  { name: "CSS", value: 92 },
-  { name: "SQL", value: 87 },
-  { name: "NoSQL", value: 85 },
+  { name: "Full Stack Development", value: 94 },
+  { name: "Frontend / UI & UX", value: 92 },
+  { name: "Python & Facial Recognition", value: 90 },
+  { name: "JavaScript / TypeScript", value: 90 },
+  { name: "Mobile App Development", value: 86 },
+  { name: "MySQL & SQL Server", value: 88 },
+  { name: "Mobile Money API Integration", value: 87 },
+  { name: "Git / GitHub & Networking", value: 85 },
+  { name: "Graphic Design", value: 86 },
+  { name: "AI-Assisted Engineering", value: 95 },
 ];
 
 export default function Resume() {
@@ -49,48 +49,76 @@ export default function Resume() {
       {/* Education & Experience */}
       <div className="resume__grid">
         <div>
-          <h3 className="resume__heading">Summary</h3>
+          <h3 className="resume__heading">Professional Profile</h3>
           <p className="text-secondary leading-relaxed">
-            Ebenezer A.A Sam, Full-stack web developer and IT specialist passionate about system architecture,
-            resilient back‑end services, and modern digital experiences. I craft efficient, interactive
-            applications that feel effortless for the people who use them, backed by strong fundamentals in
-            information technology, systems engineering, and scalable web solutions.
+            Sam Ebenezer Akwasi Afrimu — Entry Level IT Professional and dependable, detail-focused
+            developer who enjoys learning new things and taking initiative. Whether building
+            something from scratch, supporting a team, or teaching others, I bring patience,
+            curiosity, and a strong sense of responsibility—caring about doing things properly
+            rather than quickly.
           </p>
           <ul className="resume__meta mt-3">
             <li>
-              <strong>Location:</strong> Ghana
+              <strong>Location:</strong> Accra, Ghana
             </li>
             <li>
               <strong>Email:</strong>{" "}
-              <a href="mailto:buggybigsam@gmail.com">buggybigsam@gmail.com</a>
+              <a href="mailto:sameben0123@gmail.com">sameben0123@gmail.com</a>
             </li>
             <li>
               <strong>Phone:</strong>{" "}
-              <a href="tel:0244203222">0244203222</a>
+              <a href="tel:0244203222">0244 203 222</a>
             </li>
             <li>
-              <strong>Snapchat:</strong>{" "}
+              <strong>LinkedIn:</strong>{" "}
               <a
-                href="https://snapchat.com/t/O2P7Amd8"
+                href="https://www.linkedin.com/in/sam-ebenezer-6115b540b"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                @buggy_bigsam
+                sam-ebenezer-6115b540b
               </a>
             </li>
           </ul>
         </div>
 
         <div>
-          <h3 className="resume__heading">Education</h3>
+          <h3 className="resume__heading">Experience &amp; Education</h3>
           <ul className="about__timeline">
             <li>
-              <span className="about__timeline-year">2023 to 2026</span>
+              <span className="about__timeline-year">Oct 2026 – Present</span>
               <div className="about__timeline-role">
-                Bachelor Of Science in Information Technology · Ghana Communication Technology University
+                National Service Personnel · BBOXX Ghana
               </div>
               <p className="resume__note">
-                Focus areas: Information Technology, Web & Software Architecture, Networking, and Database Systems.
+                Support and maintain systems, and handle data.
+              </p>
+            </li>
+            <li>
+              <span className="about__timeline-year">Feb 2025 – Apr 2025</span>
+              <div className="about__timeline-role">
+                Intern, Compliance Department · Ghana Revenue Authority
+              </div>
+              <p className="resume__note">
+                Supported the Compliance Department with data recording and compliance-related tasks.
+              </p>
+            </li>
+            <li>
+              <span className="about__timeline-year">Nov 2022 – Feb 2025</span>
+              <div className="about__timeline-role">
+                Teacher · Rose of Sharon School
+              </div>
+              <p className="resume__note">
+                Provided classroom instruction and supported students&apos; learning and development.
+              </p>
+            </li>
+            <li>
+              <span className="about__timeline-year">Jan 2023 – Sep 2026</span>
+              <div className="about__timeline-role">
+                BSc Information Technology · Ghana Communication Technology University
+              </div>
+              <p className="resume__note">
+                Coursework: Management Information Systems, System Administration. Certifications: Anthropic Claude Code 101, Claude Code in Action, Claude Platform 101, Intro to Claude Cowork.
               </p>
             </li>
           </ul>

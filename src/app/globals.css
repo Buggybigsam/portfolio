@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
 :root {
-    --bg-0: #080808;
-    --bg-1: #111111;
-    --bg-2: #181818;
-    --surface-1: rgba(255, 255, 255, 0.04);
-    --surface-2: rgba(255, 255, 255, 0.08);
-    --text-primary: #F5F5F0;
-    --text-secondary: #9A9A9A;
-    --text-muted: #666666;
+    --bg-0: #ffffff;
+    --bg-1: #f8fafc;
+    --bg-2: #f1f5f9;
+    --surface-1: rgba(15, 23, 42, 0.03);
+    --surface-2: rgba(15, 23, 42, 0.06);
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
     --accent: #4D7CFF;
     --accent-soft: rgba(77, 124, 255, 0.16);
     --accent-strong: rgba(77, 124, 255, 0.35);
-    --border: #242424;
-    --card: #111111;
+    --border: #e2e8f0;
+    --card: #ffffff;
     --radius-xl: 32px;
     --radius-large: 24px;
     --radius-medium: 16px;
@@ -21,7 +21,7 @@
     --max-width: 1200px;
     --transition-base: 420ms cubic-bezier(0.19, 1, 0.22, 1);
     --transition-fast: 280ms ease;
-    --shadow-soft: 0 20px 45px rgba(0, 0, 0, 0.5);
+    --shadow-soft: 0 12px 32px rgba(15, 23, 42, 0.08);
     --blur: saturate(180%) blur(28px);
 }
 
@@ -37,7 +37,7 @@ html {
 
 body {
     font-family: var(--font-inter), 'Inter', sans-serif;
-    background: #080808;
+    background: #ffffff;
     color: var(--text-primary);
     -webkit-font-smoothing: antialiased;
     line-height: 1.6;
@@ -72,7 +72,7 @@ button {
     justify-content: center;
     background: radial-gradient(circle at 20% 20%, rgba(77, 124, 255, 0.10), transparent 55%),
                 radial-gradient(circle at 80% 10%, rgba(77, 124, 255, 0.08), transparent 60%),
-                #080808;
+                #ffffff;
     backdrop-filter: blur(18px);
     z-index: 9999;
     transition: opacity 600ms ease, visibility 600ms ease;
@@ -85,9 +85,9 @@ button {
     justify-items: center;
     padding: 2.5rem 3rem;
     border-radius: var(--radius-large);
-    background: #111111;
-    border: 1px solid #242424;
-    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.6);
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 28px 60px rgba(15, 23, 42, 0.12);
 }
 
 .preloader__logo {
@@ -207,14 +207,14 @@ main {
 }
 
 .button--ghost {
-    border: 1px solid #242424;
+    border: 1px solid #e2e8f0;
     background: rgba(255, 255, 255, 0.05);
     box-shadow: inset 0 0 0 1px rgba(77, 124, 255, 0.08);
     color: var(--text-primary);
 }
 
 .button--ghost:hover {
-    box-shadow: inset 0 0 0 1px rgba(77, 124, 255, 0.35), 0 8px 24px rgba(0, 0, 0, 0.3);
+    box-shadow: inset 0 0 0 1px rgba(77, 124, 255, 0.35), 0 8px 24px rgba(15, 23, 42, 0.07);
 }
 
 .button--outline {
@@ -392,7 +392,7 @@ main {
     padding: 2rem;
     border-radius: var(--radius-xl);
     background: linear-gradient(160deg, rgba(17, 17, 17, 0.92), rgba(17, 17, 17, 0.75));
-    border: 1px solid #242424;
+    border: 1px solid #e2e8f0;
     box-shadow: var(--shadow-soft);
     backdrop-filter: var(--blur);
     -webkit-backdrop-filter: var(--blur);
@@ -418,7 +418,7 @@ main {
     display: block;
     width: 100%;
     height: 1px;
-    background: linear-gradient(90deg, #242424, transparent);
+    background: linear-gradient(90deg, #e2e8f0, transparent);
 }
 
 .hero__orb {
@@ -461,7 +461,7 @@ main {
     display: grid;
     gap: 1.75rem;
     padding-left: 1rem;
-    border-left: 1px solid #242424;
+    border-left: 1px solid #e2e8f0;
 }
 
 .about__timeline-year {
@@ -504,15 +504,15 @@ main {
     aspect-ratio: 3 / 4;
     border-radius: var(--radius-large);
     overflow: hidden;
-    background: #111111;
-    border: 1px solid #242424;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
     box-shadow: var(--shadow-soft);
     transition: transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .about__portrait-frame:hover {
     transform: translateY(-4px) scale(1.01);
-    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5), 0 0 0 4px rgba(77, 124, 255, 0.2);
+    box-shadow: 0 24px 50px rgba(15, 23, 42, 0.10), 0 0 0 4px rgba(77, 124, 255, 0.2);
 }
 
 .about__portrait-img {
@@ -543,8 +543,8 @@ main {
 .capability {
     padding: 2.75rem 2.5rem;
     border-radius: var(--radius-large);
-    background: #111111;
-    border: 1px solid #242424;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
     box-shadow: var(--shadow-soft);
     display: grid;
     gap: 1.25rem;
@@ -554,7 +554,7 @@ main {
 .capability:hover {
     transform: translateY(-4px);
     border-color: rgba(77, 124, 255, 0.35);
-    box-shadow: 0 28px 55px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 28px 55px rgba(15, 23, 42, 0.10);
 }
 
 .capability h3 {
@@ -701,8 +701,8 @@ main {
     text-decoration: none;
     color: inherit;
     box-shadow: var(--shadow-soft);
-    background: #111111;
-    border: 1px solid #242424;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
     transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
 }
 
@@ -849,8 +849,8 @@ main {
 }
 
 .repo-card {
-    background: #111111;
-    border: 1px solid #242424;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
     border-radius: 14px;
     padding: 1.25rem 1.4rem;
     display: flex;
@@ -922,8 +922,8 @@ main {
 }
 
 .testimonial {
-    background: #111111;
-    border: 1px solid #242424;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
     border-left: 3px solid #4D7CFF;
     border-radius: 14px;
     padding: 1.5rem 1.6rem;
@@ -931,7 +931,7 @@ main {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
 }
 
 .testimonial p {
@@ -1004,8 +1004,8 @@ main {
 .contact__card {
     padding: 2.5rem;
     border-radius: var(--radius-large);
-    background: #111111;
-    border: 1px solid #242424;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
     box-shadow: var(--shadow-soft);
     display: grid;
     gap: 1.25rem;
@@ -1040,8 +1040,8 @@ main {
     width: 100%;
     padding: 0.75rem 0.9rem;
     border-radius: 12px;
-    border: 1px solid #242424;
-    background: #080808;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
     color: var(--text-primary);
     outline: none;
     font-family: inherit;
@@ -1059,7 +1059,7 @@ main {
 .form__group select:focus {
     border-color: #4D7CFF;
     box-shadow: 0 0 0 4px rgba(77, 124, 255, 0.15);
-    background: #0d0d0d;
+    background: #ffffff;
 }
 
 .form__actions {
@@ -1074,7 +1074,7 @@ main {
 .contact__socials-section {
     margin-top: 1.5rem;
     padding-top: 1.5rem;
-    border-top: 1px solid #242424;
+    border-top: 1px solid #e2e8f0;
     display: flex;
     flex-direction: column;
     gap: 0.85rem;
@@ -1103,7 +1103,7 @@ main {
     padding: 0.55rem 0.95rem;
     border-radius: 999px;
     background: rgba(255, 255, 255, 0.03);
-    border: 1px solid #242424;
+    border: 1px solid #e2e8f0;
     color: var(--text-secondary);
     font-size: 0.85rem;
     font-weight: 500;
@@ -1237,12 +1237,12 @@ main {
     max-width: min(420px, 100vw - 3rem);
     padding: 0.9rem 1.25rem;
     border-radius: 999px;
-    background: #111111;
-    border: 1px solid #242424;
-    color: #F5F5F0;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #0f172a;
     font-size: 0.9rem;
     font-weight: 500;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1319,9 +1319,9 @@ main {
     width: 48px;
     height: 48px;
     border-radius: 50%;
-    background: #111111;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
-    border: 1px solid #242424;
+    background: #ffffff;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
     color: var(--text-secondary);
     transition: all 0.25s ease;
     position: relative;
@@ -1344,9 +1344,9 @@ main {
 .nav-menu a span.nav-tooltip {
     position: absolute;
     left: 60px;
-    background: #111111;
-    border: 1px solid #242424;
-    color: #F5F5F0;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #0f172a;
     padding: 4px 10px;
     border-radius: 6px;
     font-size: 0.78rem;
@@ -1358,7 +1358,7 @@ main {
     transform: translateX(-6px);
     transition: opacity 0.2s, transform 0.2s;
     pointer-events: none;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.10);
 }
 
 .nav-menu a:hover span.nav-tooltip {
@@ -1371,11 +1371,11 @@ main {
     position: fixed;
     top: 20px;
     right: 20px;
-    background: #111111;
+    background: #ffffff;
     backdrop-filter: saturate(180%) blur(12px);
     -webkit-backdrop-filter: saturate(180%) blur(12px);
     color: var(--accent);
-    border: 1px solid #242424;
+    border: 1px solid #e2e8f0;
     width: 48px;
     height: 48px;
     border-radius: 14px;
@@ -1384,7 +1384,7 @@ main {
     justify-content: center;
     cursor: pointer;
     z-index: 9998;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -1396,7 +1396,7 @@ main {
 .mobile-nav-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, 0.7);
+    background: rgba(15, 23, 42, 0.18);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
     opacity: 0;
@@ -1427,11 +1427,11 @@ main {
     #header {
         width: 280px;
         left: -290px;
-        background: #0d0d0d;
+        background: #ffffff;
         backdrop-filter: blur(20px);
         -webkit-backdrop-filter: blur(20px);
-        border-right: 1px solid #242424;
-        box-shadow: 10px 0 35px rgba(0, 0, 0, 0.6);
+        border-right: 1px solid #e2e8f0;
+        box-shadow: 10px 0 35px rgba(15, 23, 42, 0.12);
         z-index: 999;
         padding: 3rem 1.5rem;
     }

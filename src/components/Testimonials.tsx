@@ -1,6 +1,11 @@
 const TESTIMONIALS = [
   {
     quote:
+      "Sam built Rose of Sharon Kids Montessori a warm, trustworthy online home. Parents can easily explore our curriculum from Crèche to JHS 3 and apply for admission without hassle.",
+    author: "Mrs. Amoah — Headmistress, Rose of Sharon Kids Montessori",
+  },
+  {
+    quote:
       "Ebenezer delivered our backend integrations on time with clean, well-documented code. A reliable developer who communicates well throughout the process.",
     author: "Engineering Collaborator, Ghana",
   },
